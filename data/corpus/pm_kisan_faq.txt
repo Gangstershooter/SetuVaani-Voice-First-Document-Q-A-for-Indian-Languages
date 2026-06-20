@@ -1,0 +1,36 @@
+PM-KISAN Scheme — Frequently Asked Questions
+(Mock document for the SetuVaani demo. Not official. Figures are illustrative.)
+
+What is PM-KISAN?
+Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a central government income
+support scheme for landholding farmer families. It is administered by the
+Ministry of Agriculture and Farmers Welfare.
+
+How much money does a farmer receive?
+Eligible farmers receive 6,000 rupees per year. The amount is paid in three
+equal installments of 2,000 rupees each, roughly once every four months,
+directly into the beneficiary's bank account.
+
+Who is eligible?
+All landholding farmer families with cultivable land are eligible, subject to
+exclusion criteria. Income tax payers, serving or retired government employees
+drawing a monthly pension above 10,000 rupees, and constitutional post holders
+are not eligible.
+
+How do I register?
+Register at the nearest Common Service Centre or on the PM-KISAN portal. You
+will need your Aadhaar number, a bank account, and land record details. Aadhaar
+linking is mandatory for payment.
+
+What is eKYC and how do I complete it?
+eKYC is required to keep receiving installments. You can complete it on the
+portal using Aadhaar-based OTP authentication: enter your Aadhaar number, then
+the one time password sent to your registered mobile number.
+
+When is the next installment released?
+Installments are released after the beneficiary list for the cycle is approved.
+Check your payment status on the portal under the Beneficiary Status tab.
+
+Helpline
+For payment or registration issues, call the PM-KISAN helpline at 155261 or
+1800-115-526, or email pmkisan-ict@gov.in.

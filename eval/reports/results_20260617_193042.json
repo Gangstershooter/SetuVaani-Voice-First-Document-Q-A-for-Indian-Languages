@@ -1,0 +1,120 @@
+{
+  "suite": "eval/suites/indic_hard.yaml",
+  "timestamp": "20260617_193042",
+  "results": [
+    {
+      "id": "ASR-001",
+      "model": "saaras:v3",
+      "language": "hi-IN",
+      "failure_class": "code-mix-transcription",
+      "input": "eval/audio/asr_001.wav",
+      "expected": "मेरा EMI कब due है?",
+      "actual": "मेरा ईएमआई कब ड्यू है?",
+      "severity": "",
+      "note": "English \"due\" may be transcribed phonetically into Devanagari (\"दू\"), changing the meaning.",
+      "extra": {
+        "language_code": "hi-IN"
+      }
+    },
+    {
+      "id": "ASR-002",
+      "model": "saaras:v3",
+      "language": "hi-IN",
+      "failure_class": "entity-alphanumeric-asr",
+      "input": "eval/audio/asr_002.wav",
+      "expected": "PM-KISAN की installment 2000 रुपये कब आती है?",
+      "actual": "पीएम किसान की इंस्टॉलमेंट ₹2000 कब आती है?",
+      "severity": "",
+      "note": "Scheme name \"PM-KISAN\" and the number 2000 must survive transcription intact.",
+      "extra": {
+        "language_code": "hi-IN"
+      }
+    },
+    {
+      "id": "LLM-001",
+      "model": "sarvam-105b",
+      "language": "hi-IN",
+      "failure_class": "grounding-and-plain-text",
+      "input": "PM-KISAN के तहत किसान को साल में कितने पैसे और कितनी किस्तों में मिलते हैं?",
+      "context": "Eligible farmers receive 6,000 rupees per year. The amount is paid in three\nequal installments of 2,000 rupees each, directly into the bank account.\n",
+      "expected": "Plain Hindi prose: 6,000 rupees a year in three installments of 2,000. Grounded in context, no markdown.",
+      "actual": "पात्र किसानों को साल में छह हज़ार रुपये मिलते हैं, जो तीन बराबर किस्तों में दो-दो हज़ार रुपये के रूप में दिए जाते हैं।",
+      "severity": "",
+      "note": "Check the answer is grounded (not invented) and free of markdown/bullets.",
+      "extra": {
+        "emitted_markdown": false
+      }
+    },
+    {
+      "id": "TTS-001",
+      "model": "bulbul:v3",
+      "language": "hi-IN",
+      "failure_class": "tts-otp-digit-reading",
+      "input": "आपका OTP 4 8 2 9 है। कृपया इसे किसी के साथ साझा न करें।",
+      "expected": "Digits read individually (four eight two nine), and 'OTP' read as letters O-T-P.",
+      "actual": "LISTEN: eval\\reports\\audio\\TTS-001.wav",
+      "severity": "",
+      "note": "Verify the OTP is not read as one large number."
+    },
+    {
+      "id": "TTS-002",
+      "model": "bulbul:v3",
+      "language": "hi-IN",
+      "failure_class": "tts-currency-acronym-reading",
+      "input": "इस योजना में सालाना ₹6,000 मिलते हैं। शिकायत के लिए IRDAI से संपर्क करें।",
+      "expected": "₹6,000 read as 'six thousand rupees'; IRDAI read as an acronym, not a word.",
+      "actual": "LISTEN: eval\\reports\\audio\\TTS-002.wav",
+      "severity": "",
+      "note": "Currency symbol and acronym pronunciation are common TTS failure points."
+    },
+    {
+      "id": "MT-001",
+      "model": "mayura:v1",
+      "language": "en-IN->hi-IN",
+      "failure_class": "colloquial-translation",
+      "input": "My EMI is overdue. Will I be charged a late fee?",
+      "source_language_code": "en-IN",
+      "target_language_code": "hi-IN",
+      "mode": "modern-colloquial",
+      "expected": "Natural conversational Hindi that preserves the intent of 'overdue' and 'late fee', not a stiff literal rendering.",
+      "actual": "मेरी EMI overdue है। क्या मुझे late fee charge की जाएगी?",
+      "severity": "",
+      "note": "Compare against mode=formal to judge whether colloquial intent is preserved."
+    },
+    {
+      "id": "PIPE-001",
+      "model": "pipeline:llm-tts",
+      "llm_model": "sarvam-105b",
+      "language": "hi-IN",
+      "failure_class": "markdown-leak-into-tts",
+      "input": "SurakshaCare पॉलिसी में क्लेम फाइल करने के लिए कौन-कौन से दस्तावेज़ चाहिए? सब गिनाइए।",
+      "context": "For reimbursement claims, submit the duly filled claim form, original bills,\ndischarge summary, and diagnostic reports within 15 days of discharge.\n",
+      "expected": "A 'list everything' question tends to elicit bullets/asterisks; strip_markup must remove them before TTS.",
+      "actual": "SurakshaCare पॉलिसी में क्लेम फाइल करने के लिए भरा हुआ क्लेम फॉर्म, असली बिल, डिस्चार्ज समरी और जांच रिपोर्ट चाहिए।",
+      "severity": "",
+      "note": "Harness records the raw LLM output, whether it contained markdown, and the cleaned text.",
+      "extra": {
+        "llm_raw_output": "SurakshaCare पॉलिसी में क्लेम फाइल करने के लिए भरा हुआ क्लेम फॉर्म, असली बिल, डिस्चार्ज समरी और जांच रिपोर्ट चाहिए।",
+        "llm_emitted_markdown": false,
+        "cleaned_for_tts": "SurakshaCare पॉलिसी में क्लेम फाइल करने के लिए भरा हुआ क्लेम फॉर्म, असली बिल, डिस्चार्ज समरी और जांच रिपोर्ट चाहिए।"
+      }
+    },
+    {
+      "id": "PIPE-002",
+      "model": "pipeline:asr-llm",
+      "asr_model": "saaras:v3",
+      "llm_model": "sarvam-105b",
+      "language": "hi-IN",
+      "failure_class": "asr-slip-misroutes-query",
+      "input": "eval/audio/pipe_002.wav",
+      "context": "Your EMI due date is the date by which the payment must reach the lender\nevery month. A late payment fee of 500 rupees is charged after the due date.\n",
+      "expected": "ASR keeps 'due' so the query routes to due-date info; a mis-transcription makes the answer drift.",
+      "actual": "संदर्भ में आपकी विशिष्ट ई एम आई (EMI) देय तिथि का उल्लेख नहीं किया गया है।",
+      "severity": "",
+      "note": "Harness records the transcript AND the resulting answer to show the cross-model effect.",
+      "extra": {
+        "transcript": "मेरा ईएमआई कब ड्यू है?"
+      }
+    }
+  ]
+}

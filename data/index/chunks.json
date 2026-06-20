@@ -1,0 +1,35 @@
+{
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunks": [
+    {
+      "text": "Digital Payments and Loan EMIs — Customer FAQ (Mock document for the SetuVaani demo. Not official. Figures are illustrative.) What is an EMI and when is it due? An EMI (Equated Monthly Installment) is a fixed amount you repay each month on a loan. Your EMI due date is the date by which the payment must reach the lender every month. It is printed on your loan statement and in the app under Loan Details. What happens if my EMI is overdue? If an EMI is not paid by the due date, a late payment fee of 500 rupees is charged, and additional interest may accrue on the overdue amount. Repeated delays can affect your credit score. How do I pay using UPI? Open any UPI app, choose Pay, enter the payee's UPI ID or scan the QR code, enter the amount, and authorize with your UPI PIN. UPI payments are instant and work 24x7. What are NEFT and IMPS? NEFT and IMPS are bank transfer methods. IMPS is instant and available around the clock. NEFT is processed in batches",
+      "source": "digital_payments_faq.txt",
+      "chunk_id": 0
+    },
+    {
+      "text": "the amount, and authorize with your UPI PIN. UPI payments are instant and work 24x7. What are NEFT and IMPS? NEFT and IMPS are bank transfer methods. IMPS is instant and available around the clock. NEFT is processed in batches and is suitable for non-urgent transfers. Both are governed by RBI rules. Why should I never share my OTP? A one time password (OTP) authorizes a transaction or login. Bank and RBI guidelines state that no genuine representative will ever ask for your OTP, PIN, or CVV. Sharing them can let a fraudster empty your account. How do I block a lost or stolen card? Block the card immediately from your bank app under Cards, or call the 24x7 helpline at 1800-123-1234. A replacement card is issued within seven working days.",
+      "source": "digital_payments_faq.txt",
+      "chunk_id": 1
+    },
+    {
+      "text": "SurakshaCare Health Insurance — Policy Summary (Mock document for the SetuVaani demo. Not a real policy. Figures are illustrative.) Policy overview SurakshaCare is an individual health insurance policy regulated under IRDAI guidelines. Policy numbers follow the format SC-2025-XXXXXXX, where the last seven characters are digits. Sum insured and premium The base sum insured is 5,00,000 rupees per year. The annual premium for an adult aged 30 is 12,500 rupees. The premium may be paid in a single payment or as a no-cost EMI of 1,050 rupees per month for twelve months. Waiting periods There is an initial waiting period of 30 days from the policy start date for all illnesses except accidents. Pre-existing diseases have a waiting period of 36 months. Cashless hospitalization Cashless treatment is available at network hospitals. Show your policy number and a government photo ID at the hospital insurance desk. For planned admission, request pre-authorization at least 48 hours in advance. How to file a claim For reimbursement claims, submit the duly filled claim form, original bills, discharge summary, and diagnostic reports within 15 days of",
+      "source": "health_insurance_policy.txt",
+      "chunk_id": 0
+    },
+    {
+      "text": "the hospital insurance desk. For planned admission, request pre-authorization at least 48 hours in advance. How to file a claim For reimbursement claims, submit the duly filled claim form, original bills, discharge summary, and diagnostic reports within 15 days of discharge. Claims are usually settled within 30 working days. Portal login and OTP To log in to the member portal, enter your policy number and the OTP sent to your registered mobile number. Never share your OTP with anyone, including people claiming to be from the insurer. Customer support Call the 24x7 claims helpline at 1800-200-4488 or email care@surakshacare.example. The IRDAI grievance cell can be reached for unresolved complaints.",
+      "source": "health_insurance_policy.txt",
+      "chunk_id": 1
+    },
+    {
+      "text": "PM-KISAN Scheme — Frequently Asked Questions (Mock document for the SetuVaani demo. Not official. Figures are illustrative.) What is PM-KISAN? Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a central government income support scheme for landholding farmer families. It is administered by the Ministry of Agriculture and Farmers Welfare. How much money does a farmer receive? Eligible farmers receive 6,000 rupees per year. The amount is paid in three equal installments of 2,000 rupees each, roughly once every four months, directly into the beneficiary's bank account. Who is eligible? All landholding farmer families with cultivable land are eligible, subject to exclusion criteria. Income tax payers, serving or retired government employees drawing a monthly pension above 10,000 rupees, and constitutional post holders are not eligible. How do I register? Register at the nearest Common Service Centre or on the PM-KISAN portal. You will need your Aadhaar number, a bank account, and land record details. Aadhaar linking is mandatory for payment. What is eKYC and how do I complete it? eKYC is required to keep receiving installments. You can complete it on the",
+      "source": "pm_kisan_faq.txt",
+      "chunk_id": 0
+    },
+    {
+      "text": "will need your Aadhaar number, a bank account, and land record details. Aadhaar linking is mandatory for payment. What is eKYC and how do I complete it? eKYC is required to keep receiving installments. You can complete it on the portal using Aadhaar-based OTP authentication: enter your Aadhaar number, then the one time password sent to your registered mobile number. When is the next installment released? Installments are released after the beneficiary list for the cycle is approved. Check your payment status on the portal under the Beneficiary Status tab. Helpline For payment or registration issues, call the PM-KISAN helpline at 155261 or 1800-115-526, or email pmkisan-ict@gov.in.",
+      "source": "pm_kisan_faq.txt",
+      "chunk_id": 1
+    }
+  ]
+}

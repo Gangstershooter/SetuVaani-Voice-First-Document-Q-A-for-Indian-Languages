@@ -1,0 +1,29 @@
+# Sarvam AI Python SDK — ASR (Saaras), LLM (sarvam-105b), TTS (Bulbul), translate
+sarvamai
+
+# API + orchestration
+fastapi
+uvicorn[standard]
+python-multipart        
+
+# Voice UI
+streamlit
+requests                
+
+# Local RAG: offline embeddings + semantic search
+sentence-transformers   # pulls in PyTorch (large download, first run only)
+numpy
+pypdf                  
+
+
+python-dotenv
+pyyaml
+
+# Voice Activity Detection — trim recordings to speech before ASR (Silero VAD)
+silero-vad
+soundfile
+scipy
+
+# Hybrid retrieval (keyword) + eval metrics
+rank-bm25
+jiwer

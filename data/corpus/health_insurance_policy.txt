@@ -1,0 +1,36 @@
+SurakshaCare Health Insurance — Policy Summary
+(Mock document for the SetuVaani demo. Not a real policy. Figures are illustrative.)
+
+Policy overview
+SurakshaCare is an individual health insurance policy regulated under IRDAI
+guidelines. Policy numbers follow the format SC-2025-XXXXXXX, where the last
+seven characters are digits.
+
+Sum insured and premium
+The base sum insured is 5,00,000 rupees per year. The annual premium for an
+adult aged 30 is 12,500 rupees. The premium may be paid in a single payment or
+as a no-cost EMI of 1,050 rupees per month for twelve months.
+
+Waiting periods
+There is an initial waiting period of 30 days from the policy start date for all
+illnesses except accidents. Pre-existing diseases have a waiting period of 36
+months.
+
+Cashless hospitalization
+Cashless treatment is available at network hospitals. Show your policy number
+and a government photo ID at the hospital insurance desk. For planned admission,
+request pre-authorization at least 48 hours in advance.
+
+How to file a claim
+For reimbursement claims, submit the duly filled claim form, original bills,
+discharge summary, and diagnostic reports within 15 days of discharge. Claims
+are usually settled within 30 working days.
+
+Portal login and OTP
+To log in to the member portal, enter your policy number and the OTP sent to
+your registered mobile number. Never share your OTP with anyone, including
+people claiming to be from the insurer.
+
+Customer support
+Call the 24x7 claims helpline at 1800-200-4488 or email care@surakshacare.example.
+The IRDAI grievance cell can be reached for unresolved complaints.

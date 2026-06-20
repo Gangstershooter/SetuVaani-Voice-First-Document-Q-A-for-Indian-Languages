@@ -1,0 +1,33 @@
+Digital Payments and Loan EMIs — Customer FAQ
+(Mock document for the SetuVaani demo. Not official. Figures are illustrative.)
+
+What is an EMI and when is it due?
+An EMI (Equated Monthly Installment) is a fixed amount you repay each month on a
+loan. Your EMI due date is the date by which the payment must reach the lender
+every month. It is printed on your loan statement and in the app under Loan
+Details.
+
+What happens if my EMI is overdue?
+If an EMI is not paid by the due date, a late payment fee of 500 rupees is
+charged, and additional interest may accrue on the overdue amount. Repeated
+delays can affect your credit score.
+
+How do I pay using UPI?
+Open any UPI app, choose Pay, enter the payee's UPI ID or scan the QR code,
+enter the amount, and authorize with your UPI PIN. UPI payments are instant and
+work 24x7.
+
+What are NEFT and IMPS?
+NEFT and IMPS are bank transfer methods. IMPS is instant and available around
+the clock. NEFT is processed in batches and is suitable for non-urgent
+transfers. Both are governed by RBI rules.
+
+Why should I never share my OTP?
+A one time password (OTP) authorizes a transaction or login. Bank and RBI
+guidelines state that no genuine representative will ever ask for your OTP, PIN,
+or CVV. Sharing them can let a fraudster empty your account.
+
+How do I block a lost or stolen card?
+Block the card immediately from your bank app under Cards, or call the 24x7
+helpline at 1800-123-1234. A replacement card is issued within seven working
+days.

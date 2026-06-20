@@ -1,0 +1,21 @@
+# Retrieval gold set: each query's relevant source document(s), by filename.
+# Used by run_retrieval_eval.py to compute Recall@k and MRR (local, no API key).
+queries:
+  - query: "How much money does a farmer get under PM-KISAN and in how many installments?"
+    relevant: [pm_kisan_faq.txt]
+  - query: "How do I complete eKYC for PM-KISAN using OTP?"
+    relevant: [pm_kisan_faq.txt]
+  - query: "What is the PM-KISAN helpline number?"
+    relevant: [pm_kisan_faq.txt]
+  - query: "What is the sum insured and annual premium of the health policy?"
+    relevant: [health_insurance_policy.txt]
+  - query: "How do I file a cashless hospital claim?"
+    relevant: [health_insurance_policy.txt]
+  - query: "What is the waiting period for pre-existing diseases?"
+    relevant: [health_insurance_policy.txt]
+  - query: "What late fee is charged if my EMI is overdue?"
+    relevant: [digital_payments_faq.txt]
+  - query: "How do I block a lost or stolen card?"
+    relevant: [digital_payments_faq.txt]
+  - query: "Why should I never share my OTP with anyone?"
+    relevant: [digital_payments_faq.txt]
